@@ -10,3 +10,4 @@ I'm interested in making this as useful as possible in scenarios where video con
 * A great idea from [this comment](https://arundquist.wordpress.com/2020/04/08/synchronous-meeting-dashboard/#comment-10028) from John Burk. Basically a way for participants to chat with a subset of other participants. 
     * I think I would have the instructor press a button or something to create pairs of students randomly. That would send an event with all the pairings and set them up to only respond to events (chats) that are for them.
     * The audio would still be for everyone, but it reminds of when I do think-pair-share and continue to give hints.
+    * **this is done**
